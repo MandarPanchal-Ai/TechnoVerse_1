@@ -7,7 +7,7 @@ function Cart({ cart, setCart, isOpen, setIsOpen }) {
 
   const fetchCart = async () => {
     try {
-      const response = await fetch("https://technoverse1.vercel.app/cart");
+      const response = await fetch("https://techno-verse-1.vercel.app/cart");
 
       if (!response.ok) {
         throw new Error("Could not fetch cart");
@@ -53,7 +53,7 @@ function Cart({ cart, setCart, isOpen, setIsOpen }) {
     try {
       if (newQuantity === 0) {
         const response = await fetch(
-          `https://technoverse1.vercel.app/cart/${id}`,
+          `https://techno-verse-1.vercel.app/cart/${id}`,
           { method: "DELETE" }
         );
 
@@ -62,7 +62,7 @@ function Cart({ cart, setCart, isOpen, setIsOpen }) {
         }
       } else {
         const response = await fetch(
-          `https://technoverse1.vercel.app/cart/${id}?quantity=${newQuantity}`,
+          `https://techno-verse-1.vercel.app/cart/${id}?quantity=${newQuantity}`,
           { method: "PUT" }
         );
 
@@ -83,7 +83,7 @@ function Cart({ cart, setCart, isOpen, setIsOpen }) {
   const removeItem = async (id) => {
     try {
       const response = await fetch(
-        `https://technoverse1.vercel.app/cart/${id}`,
+        `https://techno-verse-1.vercel.app/cart/${id}`,
         {
           method: "DELETE"
         }

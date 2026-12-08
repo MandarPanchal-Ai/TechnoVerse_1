@@ -5,15 +5,17 @@ import Cart from "./components/cart.jsx";
 import "./App.css";
 import Sidebar from "./components/sidenav.jsx";
 
+
 function App() {
   const [cart, setCart] = useState([]);
   const [isOpen, setIsOpen] = useState(false);
+  
 
   // Load existing cart from FastAPI when website starts
   useEffect(() => {
     const fetchCart = async () => {
       try {
-        const response = await fetch("https://technoverse1.vercel.app/cart");
+        const response = await fetch("https://techno-verse-1.vercel.app/cart");
 
         if (!response.ok) {
           throw new Error("Could not fetch cart");
