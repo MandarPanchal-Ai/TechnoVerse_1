@@ -18,8 +18,8 @@
 ======================================== */
 
 .product-card {
-  background-color: #151525;
-  border: 1px solid #292943;
+  background-color: #ebf4f5;
+  border: 1px solid #a855f7;
   border-radius: 16px;
   padding: 20px;
 
@@ -68,7 +68,7 @@
 /* Product headings */
 
 .product-card h1 {
-  color: white;
+  color: rgb(14, 14, 14);
   font-size: 24px;
   margin: 5px 0;
 }
@@ -76,7 +76,7 @@
 /* Product descriptions */
 
 .product-card p {
-  color: #d1d1df;
+  color: #090909;
   font-size: 15px;
   line-height: 1.5;
   margin: 3px 0;
@@ -85,7 +85,7 @@
 /* Product buttons */
 
 .products button {
-  background: linear-gradient(135deg, #9333ea, #6d28d9);
+  background: linear-gradient( #0a1647);
   color: white;
   border: none;
 
@@ -148,9 +148,7 @@
 
   background: linear-gradient(
     120deg,
-    #19152f,
-    #25204a,
-    #17172b
+    #ebf4f5
   );
 
   border: 1px solid rgba(168, 85, 247, 0.5);
@@ -183,7 +181,7 @@
 }
 
 .hero-tag {
-  color: #c084fc;
+  color: #0a1647;
   font-size: 13px;
   font-weight: bold;
   letter-spacing: 3px;
@@ -191,20 +189,20 @@
 }
 
 .hero-content h1 {
-  color: white;
+  color: rgb(11, 11, 11);
   font-size: 42px;
   margin-bottom: 15px;
 }
 
 .hero-description {
-  color: #b9b7ca;
+  color: #0b0b0b;
   font-size: 16px;
   line-height: 1.6;
   max-width: 450px;
 }
 
 .hero-content h2 {
-  color: #c084fc;
+  color: #0c0c0c;
   font-size: 28px;
   margin-top: 18px;
 }
@@ -212,8 +210,8 @@
 /* Hero button */
 
 .hero-button {
-  background: linear-gradient(135deg, #a855f7, #6d28d9);
-  color: white;
+  background: #0a1647;
+  color: rgb(248, 243, 243);
 
   border: none;
   padding: 13px 25px;
@@ -320,14 +318,14 @@
   border: none;
   border-radius: 50%;
 
-  background: #656078;
+  background: #151515;
   cursor: pointer;
 }
 
 .hero-dots button.active {
   width: 25px;
   border-radius: 10px;
-  background: #a855f7;
+  background: #191919;
 }
 
 /* ========================================

@@ -14,8 +14,8 @@
   max-width: 90%;
   height: 100vh;
 
-  background: #101020;
-  color: #ffffff;
+  background: #fefefe;
+  color: #0a0a0a;
 
   padding: 22px;
   box-sizing: border-box;
@@ -53,7 +53,7 @@
 }
 
 .cart-header h2 {
-  color: white;
+  color: rgb(14, 14, 14);
   font-size: 22px;
 }
 
@@ -108,7 +108,7 @@
 }
 
 .cart-item-details h3 {
-  color: white;
+  color: rgb(10, 10, 10);
   margin: 0 0 8px;
   font-size: 16px;
 }
@@ -128,7 +128,7 @@
 }
 
 .quantity-controls span {
-  color: white;
+  color: rgb(15, 15, 15);
 }
 
 .quantity-controls button {

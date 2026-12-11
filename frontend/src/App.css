@@ -15,7 +15,7 @@
   justify-content:space-between;
   align-items: center;
   gap: 20px;
-  background-color: #101020;
+  background-color: #0a1647;
   box-sizing: border-box;
 }
 
@@ -32,8 +32,8 @@
   padding: 0 20px 0 45px;
   border: 1px solid #302b4c;
   border-radius: 25px;
-  background-color: #17172b;
-  color: #ffffff;
+  background-color: #f0f0f5;
+  color: #0a0a0a;
   font-size: 16px;
   outline: none;
   box-sizing: border-box;
@@ -46,7 +46,7 @@
 
 .search-bar input:focus {
   border-color: #a855f7;
-  background-color: #17172b;
+  background-color: #fefeff;
   box-shadow: 0 0 12px rgba(168, 85, 247, 0.2);
 }
 
@@ -66,8 +66,8 @@
   padding: 13px 22px;
   border: none;
   border-radius: 25px;
-  background: linear-gradient(135deg, #9333ea, #6d28d9);
-  color: white;
+  background: linear-gradient(135deg, #fefdfe );
+  color: rgb(14, 14, 14);
   font-size: 16px;
   cursor: pointer;
   white-space: nowrap;
@@ -76,7 +76,7 @@
 }
 
 .cart-button:hover {
- background: linear-gradient(135deg, #a855f7, #7e22ce);
+ background: linear-gradient(135deg, #f6f6f7);
 }
 
 .brand-logo {
@@ -88,7 +88,7 @@
 
 body {
   margin: 0;
-  background-color: #0B0B14;
+  background-color: #ebf4f5;
   color: #FFFFFF;
   font-family: Arial, sans-serif;
     min-height: 100%;

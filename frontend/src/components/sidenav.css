@@ -4,7 +4,7 @@
   left: 20px;
 
   font-size: 26px;
-  color: white;
+  color: rgb(246, 244, 244);
 
   background: transparent;
   border: none;
@@ -29,8 +29,8 @@
   top: 0;
   left: 0;
 
-  background: #101020;
-  border-right: 1px solid #292943;
+  background: #0a1647;
+  border-right: 1px solid #0a1647 ;
 
   overflow-x: hidden;
   padding-top: 80px;
@@ -51,7 +51,7 @@
   padding: 15px 22px;
   margin: 8px 15px;
 
-  color: #A1A1AA;
+  color: #fdfbfb;
   font-size: 16px;
   font-weight: 500;
 
@@ -62,8 +62,8 @@
 }
 
 .sidenav a:hover {
-  color: #FFFFFF;
-  background: rgba(168, 85, 247, 0.15);
+  color: #0f0e0e;
+  background: rgba(246, 246, 247, 0.15);
   border-left: 3px solid #A855F7;
   transform: translateX(4px);
 }
@@ -106,7 +106,7 @@
 }
 
 .sidebar-brand p {
-  color: #88889A;
+  color: #f2f2f7;
   font-size: 12px;
   margin-top: 6px;
 }
